@@ -67,3 +67,7 @@ dist/<skill-name>.zip              uploadable copy of each skill
 3. **Document it.** Add `<skill-name>/README.md`: what it does, how to ask for it, an example, and any limits.
 4. **List it.** Add an entry to `.claude-plugin/marketplace.json` and a row to the table above.
 5. **Package it.** Run `./package.sh`, then commit everything, zips included.
+
+## License
+
+[MIT](LICENSE)
