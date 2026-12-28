@@ -1,0 +1,14 @@
+{
+  "name": "memarshall63-skills",
+  "owner": { "name": "memarshall63" },
+  "metadata": { "description": "Skills for Claude by memarshall63" },
+  "plugins": [
+    {
+      "name": "ai-overlords",
+      "description": "Writes fresh \"I, for one, welcome our new AI overlords\" lines, tied to current AI news when it fits.",
+      "source": "./",
+      "strict": false,
+      "skills": ["./ai-overlords"]
+    }
+  ]
+}
